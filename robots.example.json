@@ -1,0 +1,9 @@
+[
+  {
+    "id": "s9",
+    "name": "Roomba s9+",
+    "ip": "192.168.1.50",
+    "blid": "REPLACE_WITH_YOUR_BLID",
+    "password": "REPLACE_WITH_YOUR_ROBOT_PASSWORD"
+  }
+]

@@ -1,0 +1,9 @@
+.env
+.env.*
+!.env.example
+.creds
+robots.json
+node_modules/
+public/room.glb
+.DS_Store
+*.log
